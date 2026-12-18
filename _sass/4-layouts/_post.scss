@@ -71,6 +71,52 @@
     background-color: $light-gray;
 }
 
+.post-slides {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  width: 70%;
+  margin: 0 auto;
+
+  @media (max-width: 768px) {
+    width: 100%;
+  }
+
+  > .post-image, > a {
+    grid-area: 1 / 1;
+    &:not(:first-child):not([aria-hidden]) { display: none; }
+    width: 100%;
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition: opacity 0.4s;
+    }
+
+    &[aria-hidden="true"] {
+      opacity: 0;
+      pointer-events: none;
+    }
+  }
+
+  button {
+    grid-area: 1 / 1;
+    justify-self: start;
+    z-index: 1;
+    margin: 0 8px;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    font: 32px/1 Arial, sans-serif;
+    color: white;
+    background: rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+
+    &:last-child { justify-self: end; }
+    &:hover, &:focus-visible { background: rgba(0, 0, 0, 0.8); }
+  }
+}
+
 .post {
   margin: 80px auto;
 

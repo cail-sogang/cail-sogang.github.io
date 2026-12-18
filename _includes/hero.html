@@ -22,7 +22,11 @@
       </div>
       <div class="col col-6 col-t-12">
         <div class="hero__image">
-          <img src="{{site.baseurl}}/images/{{ site.data.settings.author.image }}" alt="">
+          {% if site.posts.size > 0 %}
+            {% include post-slides.html home=true %}
+          {% else %}
+            <img src="{{site.baseurl}}/images/{{ site.data.settings.author.image }}" alt="">
+          {% endif %}
         </div>
       </div>
       {% if site.data.settings.author.bio2_markdown %}

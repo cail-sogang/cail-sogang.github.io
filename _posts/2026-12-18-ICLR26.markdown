@@ -1,0 +1,45 @@
+---
+layout: post
+title:  "Two papers are accepted to ICLR-26!"
+date:   2026-12-18 00:00:00 +0300
+image:  iclr26_sis.png
+image_alt: Spatially Invariant Similarity (SIS)
+second_image: iclr26_maxcd.png
+second_image_alt: Compositional Diffusion with Maximal-Noise Transitions (MaxCD)
+tags:   Publications
+---
+
+Our two papers are accepted to International Conference on Learning Representation (ICLR-26) 🎉.
+
+<br>
+
+**(1) Uncovering Conceptual Geometry in Diffusion Models with Spatially Invariant Similarity**
+
+This paper introduces <b>Spatially Invariant Similarity (SIS)</b>, a training-free and model-agnostic method that uncovers how diffusion models internally organize visual concepts and how their relational structures evolve across network layers and denoising timesteps, with applications to identifying rare generations.
+
+
+**(2) Compositional Diffusion with Maximal-Noise Transitions for Long-Horizon Planning**
+
+This paper introduces <b>MaxCD</b>, a training-free compositional diffusion method that mitigates mode-averaging between overlapping local generations by modifying sampling transitions, enabling more reliable long-horizon planning and visually coherent panorama generation.
+
+
+---
+
+(1) Title: Uncovering Conceptual Geometry in Diffusion Models with Spatially Invariant Similarity
+<br>
+Authors: Jeongwoo Son, Jeewon Yang, and Haedong Jeong
+<br><br>
+Accepted version:
+- (To appear)
+
+(2) Title: Compositional Diffusion with Maximal-Noise Transitions for Long-Horizon Planning
+<br>
+Authors: Kyowoon Lee and Haedong Jeong
+<br><br>
+Accepted version:
+- (To appear)  
+- [Project page](https://max-comp-diffusion.github.io/)
+
+
+
+---

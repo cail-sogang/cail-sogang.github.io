@@ -1,0 +1,42 @@
+<div class="post-slides">
+  {% if include.home %}
+    {% for entry in site.posts %}
+      {% if entry.image %}
+        <a href="{{ entry.url | relative_url }}">
+          <img src="{{ site.baseurl }}/images/{{ entry.image }}" alt="{{ entry.title | escape }}">
+        </a>
+      {% endif %}
+    {% endfor %}
+  {% else %}
+    <img class="post-image" src="{{site.baseurl}}/images/{{page.image}}" alt="{{ page.image_alt | escape }}">
+    <img class="post-image" src="{{site.baseurl}}/images/{{page.second_image}}" alt="{{ page.second_image_alt | escape }}">
+  {% endif %}
+  <button type="button" hidden aria-label="Previous image">&#8249;</button>
+  <button type="button" hidden aria-label="Next image">&#8250;</button>
+</div>
+<script>
+  (() => {
+    const container = document.currentScript.previousElementSibling;
+    const slides = container.querySelectorAll(':scope > img, :scope > a');
+    const buttons = container.querySelectorAll('button');
+    if (slides.length < 2) return;
+    let current = 0;
+    let timer;
+
+    function show(index) {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((slide, i) => {
+        slide.setAttribute('aria-hidden', i !== current);
+        slide.inert = i !== current;
+      });
+      clearTimeout(timer);
+      timer = setTimeout(() => show(current + 1), 5000);
+    }
+
+    buttons.forEach((button, i) => {
+      button.hidden = false;
+      button.onclick = () => show(current + (i === 0 ? -1 : 1));
+    });
+    show(0);
+  })();
+</script>
