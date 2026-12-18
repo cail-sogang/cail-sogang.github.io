@@ -1,12 +1,12 @@
 ---
 layout: post
-title:  "One short paper is accepted to ICDM-25!"
+title:  "One short paper has been accepted to ICDM-25!"
 date:   2025-09-04 00:00:00 +0300
 image:  icdm25.png
 tags:   Publications
 ---
 
-Our paper is accepted to The 25th IEEE International Conference on Data Mining (ICDM-25) 🎉.
+Our paper has been accepted to The 25th IEEE International Conference on Data Mining (ICDM-25) 🎉.
 <br><br>
 This paper introduces the concept of Populated Region Set (PRS) to analyze internal properties of deep neural networks related to adversarial robustness. Through empirical studies, we show that a low PRS ratio is strongly linked to model robustness and propose a PRS-based regularizer that improves robustness without adversarial training.
 

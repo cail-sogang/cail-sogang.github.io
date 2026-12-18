@@ -1,12 +1,12 @@
 ---
 layout: post
-title:  "One paper is accepted to IJHCI!"
+title:  "One paper has been accepted to IJHCI!"
 date:   2026-06-01 00:00:00 +0300
 image:  ijhci_kidprompt.png
 tags:   Publications
 ---
 
-Our paper is accepted to International Journal of Human-Computer Interaction (IJHCI) 🎉.
+Our paper has been accepted to International Journal of Human-Computer Interaction (IJHCI) 🎉.
 
 <br><br>
 This paper introduces <b>KidPrompt</b> which is a learner-centered text-to-image generative AI tool that helps children explore diverse ideas, compare generated outcomes, and iteratively develop their creative thinking without relying on complex prompts.
