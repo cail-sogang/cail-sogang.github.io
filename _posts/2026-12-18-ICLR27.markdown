@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Two papers are accepted to ICLR-26!"
+title:  "Two papers are accepted to ICLR-27!"
 date:   2026-12-18 00:00:00 +0300
 image:  iclr26_sis.png
 image_alt: Spatially Invariant Similarity (SIS)
@@ -9,7 +9,7 @@ second_image_alt: Compositional Diffusion with Maximal-Noise Transitions (MaxCD)
 tags:   Publications
 ---
 
-Our two papers are accepted to International Conference on Learning Representation (ICLR-26) 🎉.
+Our two papers are accepted to International Conference on Learning Representation (ICLR-27) 🎉.
 
 <br>
 

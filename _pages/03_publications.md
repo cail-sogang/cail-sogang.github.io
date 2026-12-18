@@ -6,8 +6,8 @@ image:
 ---
 
 **2026**
-* Jeongwoo Son, Jeewon Yang, and <b>Haedong Jeong</b>, 2026, “Uncovering Conceptual Geometry in Diffusion Models with Spatially Invariant Similarity,” International Conference on Learning Representations, [*ICLR-26*]. (To appear) 
-* Kyowoon Lee and <b>Haedong Jeong</b>, 2026, “Compositional Diffusion with Maximal-Noise Transitions for Long-Horizon Planning,” International Conference on Learning Representations, [*ICLR-26*]. (To appear) 
+* Jeongwoo Son, Jeewon Yang, and <b>Haedong Jeong</b>, 2026, “Uncovering Conceptual Geometry in Diffusion Models with Spatially Invariant Similarity,” International Conference on Learning Representations, [*ICLR-27*]. (To appear) 
+* Kyowoon Lee and <b>Haedong Jeong</b>, 2026, “Compositional Diffusion with Maximal-Noise Transitions for Long-Horizon Planning,” International Conference on Learning Representations, [*ICLR-27*]. (To appear) 
 * Hyerin Im, Sungho Kim, Seungho Baek, <b>Haedong Jeong</b> and Sunok Lee, 2026, “Unspoken into the Spoken: Visualizing Cultural Nuances in Intercultural Romantic Dyads through Generative AI-driven Art,” International Journal of Human-Computer Interaction, [*IJHCI*](https://www.tandfonline.com/doi/abs/10.1080/10447318.2026.2727769). (JCR Q1)
 * Sunok Lee, and <b>Haedong Jeong</b>, 2026, “To Creativity, and Beyond: Empirical Studies for Learning Designs of Divergent and Critical Thinking with Text-to-Image Generative AI,” International Journal of Human-Computer Interaction, [*IJHCI*](https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2689545). (JCR Q1)
 * Jiyeon Han, Ali Mahdavi-Amiri, Hao Zhang, and <b>Haedong Jeong</b>, 2026, “CREward: A Type-Specific Creativity Reward Model,” Conference on Computer Vision and Pattern Recognition, [*CVPR-26*](https://openaccess.thecvf.com/content/CVPR2026/html/Han_CREward_A_Type-Specific_Creativity_Reward_Model_CVPR_2026_paper.html). [[Project page]](https://han-j-y.github.io/creward_prj/)
