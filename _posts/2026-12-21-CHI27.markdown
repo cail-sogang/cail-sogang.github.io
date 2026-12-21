@@ -1,0 +1,20 @@
+---
+layout: post
+title:  "One paper has been accepted to CHI-27!"
+date:   2026-12-21 00:00:00 +0300
+image:  chi27_samegpt.png
+tags:   Publications
+---
+
+Our paper has been accepted to the 2027 ACM CHI Conference on Human Factors in Computing Systems (CHI-27)! 🎉
+
+How does the same student use GPT when writing an email to a professor or a private diary entry? We studied 23 college students as they wrote cover letters, emails, cheat sheets, argumentative essays, and diary entries. Students adjusted when and how much they involved GPT in each task. Some students turned to GPT for a final check before sending an email. Privacy concerns led some to write diary entries on their own. These findings suggest that AI writing tools could help students set their own goals and revisit how much help they want as they write.
+
+---
+
+Title: Same User, Same GPT, Different Uses: How Writing Context Shapes College Students’ Interaction Patterns with Generative AI
+<br>
+Authors: Jaehee Choi, Nakyeong Jang, Sungho Kim, Haedong Jeong<sup>†</sup>, and Sunok Lee<sup>†</sup> (<sup>†</sup> Co-corresponding)
+<br><br>
+Accepted version:
+- (To appear)
